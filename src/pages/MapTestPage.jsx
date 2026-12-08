@@ -14,10 +14,10 @@ function MapTestPage() {
       <div className="mx-auto max-w-4xl">
         <header className="mb-6">
           <p className="text-xs font-bold uppercase tracking-[0.16em] text-teal-700">
-            CommuteMate map tools
+            Routigo map tools
           </p>
           <h1 className="mt-2 text-2xl font-semibold tracking-tight text-slate-900 sm:text-3xl">
-            CommuteMate – Location Picker Test
+            Routigo – Location Picker Test
           </h1>
           <p className="mt-2 text-sm leading-6 text-slate-600">
             Click the map to select a location. The selected coordinates will update below.

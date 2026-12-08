@@ -68,9 +68,9 @@ function HeroSection() {
       <div className="hero-inner page-container">
         <div className="hero-copy">
           <p className="eyebrow"><span className="eyebrow-dot" /> For everyday trips to work in Hyderabad</p>
-          <h1>Get to work, <span>together.</span></h1>
+          <h1>Every route. <span>Better together.</span></h1>
           <p className="hero-description">
-            Find a ride going your way, or share your car with people heading to work.
+            Share your ride. Split your cost. Simplify your commute.
           </p>
           <div className="hero-actions">
             {!loading && (

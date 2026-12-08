@@ -11,7 +11,7 @@ import SiteFooter from '../sections/SiteFooter.jsx'
 
 const navigationLinks = [
   { label: 'How it works', href: '#how-it-works' },
-  { label: 'Why CommuteMate', href: '#benefits' },
+  { label: 'Why Routigo', href: '#benefits' },
 ]
 
 function LandingPage() {

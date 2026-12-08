@@ -117,7 +117,7 @@ function RegisterPage() {
   return (
     <AuthLayout
       eyebrow="Start commuting smarter"
-      heading="Create your account"
+      heading="Create your Routigo account"
       subtitle="Join fellow commuters making their daily journey a little easier."
     >
       {successMessage ? (

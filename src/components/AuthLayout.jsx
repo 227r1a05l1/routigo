@@ -59,7 +59,7 @@ function AuthLayout({ children, eyebrow, heading, subtitle }) {
         </section>
       </main>
       <footer className="mx-auto max-w-6xl px-5 pb-6 text-center text-xs text-slate-400 sm:px-8">
-        CommuteMate · Better commutes, together.
+        Routigo · Every route. Better together.
       </footer>
     </div>
   )

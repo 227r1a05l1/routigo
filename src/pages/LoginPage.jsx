@@ -54,7 +54,7 @@ function LoginPage() {
   return (
     <AuthLayout
       eyebrow="Welcome back"
-      heading="Log in to CommuteMate"
+      heading="Log in to Routigo"
       subtitle="Sign in to pick up where your commute left off."
     >
       {sessionError && (
@@ -136,7 +136,7 @@ function LoginPage() {
       </form>
 
       <p className="mt-6 text-center text-sm text-slate-600">
-        New to CommuteMate?{' '}
+        New to Routigo?{' '}
         <Link className="font-semibold text-teal-700 hover:text-teal-800" to="/register">
           Create an account
         </Link>

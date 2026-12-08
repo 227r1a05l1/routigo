@@ -8,7 +8,7 @@ function SiteFooter() {
     <footer className="site-footer">
       <div className="footer-inner page-container">
         <Brand />
-        <span className="footer-copy">© {currentYear} CommuteMate. Better commutes, together.</span>
+        <span className="footer-copy">© {currentYear} Routigo. Every route. Better together.</span>
         <span className="footer-location"><MapPin aria-hidden="true" size={14} /> Hyderabad, India</span>
       </div>
     </footer>

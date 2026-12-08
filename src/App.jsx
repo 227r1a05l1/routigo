@@ -14,7 +14,7 @@ function App() {
       fallback={
         <main className="flex min-h-screen items-center justify-center bg-slate-50 px-6">
           <p aria-live="polite" className="text-sm font-medium text-slate-600">
-            Loading CommuteMate…
+            Loading Routigo…
           </p>
         </main>
       }
